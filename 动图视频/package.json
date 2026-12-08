@@ -1,0 +1,28 @@
+{
+  "name": "fitness-hud-video-template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "黑金科技风健身拉伸科普 HUD 视频可复用 Remotion 模板",
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render src/index.ts FullVideo out/demo-full.mp4",
+    "render:intro": "remotion render src/index.ts IntroScene out/demo-intro.mp4",
+    "render:action": "remotion render src/index.ts ActionScene out/demo-action.mp4",
+    "render:high-knees": "remotion render src/index.ts HighKneesAction out/high-knees-hud.mp4",
+    "render:butterfly": "remotion render src/index.ts ButterflyAction out/butterfly-hud.mp4",
+    "render:stier-intro": "remotion render src/index.ts STierIntro out/stier-intro.mp4",
+    "render:stier-full": "remotion render src/index.ts STierFullPreview out/stier-full-preview.mp4",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.242",
+    "@remotion/media-utils": "4.0.242",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.242"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.1",
+    "typescript": "^5.7.2"
+  }
+}

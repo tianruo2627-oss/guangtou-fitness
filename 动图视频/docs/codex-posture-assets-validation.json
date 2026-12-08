@@ -1,0 +1,200 @@
+{
+  "generator": "内置 image_gen",
+  "identity_reference": "D:\\gemini\\动图视频\\public\\assets\\posture-hero-ref.jpg",
+  "a_group_style_reference": "D:\\gemini\\动图视频\\public\\assets\\muscle-map-adductors.jpg",
+  "export": "1920x1080 RGB JPEG, quality 100, 4:4:4; near-black pixels <=12 normalized to RGB(0,0,0)",
+  "background_check": "Reopen final JPEG and verify all channels are zero in background mask excluding 16px silhouette transition, four 32x32 corners, and both 24px side strips.",
+  "visual_check": "Each generated image inspected for unwanted writing, numbers, watermark, identity consistency and requested anatomical/postural region. This is visual inspection, not OCR.",
+  "files": [
+    {
+      "key": "A1",
+      "file": "posture-map-01-camel.jpg",
+      "width": 1920,
+      "height": 1080,
+      "format": "JPEG",
+      "background_rgb": [
+        0,
+        0,
+        0
+      ],
+      "verified_background_pixels": 1181169,
+      "verified_background_max_channel": 0,
+      "corners_and_side_strips_max_channel": 0,
+      "visual_no_text_no_numbers_no_watermark": true,
+      "visual_anatomy_or_posture_check": "胸大肌锁骨部、三角肌前侧及上腹前侧链；下胸和手臂保持灰阶。",
+      "bytes": 1072742,
+      "sha256": "988e1793af01f88c5693f5cdd403346656d24b315f9cf6fc921264f44004b700"
+    },
+    {
+      "key": "A2",
+      "file": "posture-map-02-backbend.jpg",
+      "width": 1920,
+      "height": 1080,
+      "format": "JPEG",
+      "background_rgb": [
+        0,
+        0,
+        0
+      ],
+      "verified_background_pixels": 1339647,
+      "verified_background_max_channel": 0,
+      "corners_and_side_strips_max_channel": 0,
+      "visual_no_text_no_numbers_no_watermark": true,
+      "visual_anatomy_or_posture_check": "胸锁乳突肌、颈根部斜角肌区域及上胸前侧；后颈与面部保持灰阶。",
+      "bytes": 938824,
+      "sha256": "82ac924abf3a14f07a8957e6c4409263832a874fa4dc2b41ceaf64b8ddcc00bc"
+    },
+    {
+      "key": "A3",
+      "file": "posture-map-03-childpose.jpg",
+      "width": 1920,
+      "height": 1080,
+      "format": "JPEG",
+      "background_rgb": [
+        0,
+        0,
+        0
+      ],
+      "verified_background_pixels": 1348466,
+      "verified_background_max_channel": 0,
+      "corners_and_side_strips_max_channel": 0,
+      "visual_no_text_no_numbers_no_watermark": true,
+      "visual_anatomy_or_posture_check": "双侧背阔肌、斜方肌中下部及肩胛区；肩部和手臂保持灰阶。",
+      "bytes": 888236,
+      "sha256": "86c23b4f0f81aa8aea46864668a74bdddd3930c53354678b732e5a09f2fa1ff6"
+    },
+    {
+      "key": "A4",
+      "file": "posture-map-04-bridge.jpg",
+      "width": 1920,
+      "height": 1080,
+      "format": "JPEG",
+      "background_rgb": [
+        0,
+        0,
+        0
+      ],
+      "verified_background_pixels": 1358211,
+      "verified_background_max_channel": 0,
+      "corners_and_side_strips_max_channel": 0,
+      "visual_no_text_no_numbers_no_watermark": true,
+      "visual_anatomy_or_posture_check": "双侧臀大肌与大腿后侧腘绳肌；腰背与膝周保持灰阶。",
+      "bytes": 925917,
+      "sha256": "4d81efbaa507817d4e67ed90a4eea6399d47361ebc65faca2bd3eddd7457e8c7"
+    },
+    {
+      "key": "A5",
+      "file": "posture-map-05-crunch.jpg",
+      "width": 1920,
+      "height": 1080,
+      "format": "JPEG",
+      "background_rgb": [
+        0,
+        0,
+        0
+      ],
+      "verified_background_pixels": 630294,
+      "verified_background_max_channel": 0,
+      "corners_and_side_strips_max_channel": 0,
+      "visual_no_text_no_numbers_no_watermark": true,
+      "visual_anatomy_or_posture_check": "腹直肌、下肋缘腹横肌对应区域与前锯肌；胸肌及手臂保持灰阶。",
+      "bytes": 1854129,
+      "sha256": "0640e0eb5ff3a61539d99c3d235cdd8ee66c5a30ec51646bdf62f5cd3007dc48"
+    },
+    {
+      "key": "B1",
+      "file": "posture-issue-01-rounded-shoulders.jpg",
+      "width": 1920,
+      "height": 1080,
+      "format": "JPEG",
+      "background_rgb": [
+        0,
+        0,
+        0
+      ],
+      "verified_background_pixels": 1402515,
+      "verified_background_max_channel": 0,
+      "corners_and_side_strips_max_channel": 0,
+      "visual_no_text_no_numbers_no_watermark": true,
+      "visual_anatomy_or_posture_check": "左侧肩头前扣、胸口内收；右侧开肩、胸腔展开。",
+      "bytes": 711635,
+      "sha256": "2995eca25413539cef68f3a3e17bb2ebbacd6bccbd28e11dbf9129ed77418380"
+    },
+    {
+      "key": "B2",
+      "file": "posture-issue-02-forward-head.jpg",
+      "width": 1920,
+      "height": 1080,
+      "format": "JPEG",
+      "background_rgb": [
+        0,
+        0,
+        0
+      ],
+      "verified_background_pixels": 973857,
+      "verified_background_max_channel": 0,
+      "corners_and_side_strips_max_channel": 0,
+      "visual_no_text_no_numbers_no_watermark": true,
+      "visual_anatomy_or_posture_check": "左侧耳部前移、探颈；右侧下巴微收、头颈回正。头颈肩近景。",
+      "bytes": 1237912,
+      "sha256": "f09965850e85c9e0babdb54134c32115da57a1f7c2e3c6631eb3759811fd990c"
+    },
+    {
+      "key": "B3",
+      "file": "posture-issue-03-hunchback.jpg",
+      "width": 1920,
+      "height": 1080,
+      "format": "JPEG",
+      "background_rgb": [
+        0,
+        0,
+        0
+      ],
+      "verified_background_pixels": 1478541,
+      "verified_background_max_channel": 0,
+      "corners_and_side_strips_max_channel": 0,
+      "visual_no_text_no_numbers_no_watermark": true,
+      "visual_anatomy_or_posture_check": "左侧上背明显弓起；右侧胸背展开、脊柱自然直立。",
+      "bytes": 669172,
+      "sha256": "f4e9655113cd41c9d4a755ccaec483e1bc89067086077bcaeacfe52680c1dc03"
+    },
+    {
+      "key": "B4",
+      "file": "posture-issue-04-pelvic-tilt.jpg",
+      "width": 1920,
+      "height": 1080,
+      "format": "JPEG",
+      "background_rgb": [
+        0,
+        0,
+        0
+      ],
+      "verified_background_pixels": 1735440,
+      "verified_background_max_channel": 0,
+      "corners_and_side_strips_max_channel": 0,
+      "visual_no_text_no_numbers_no_watermark": true,
+      "visual_anatomy_or_posture_check": "左侧塌腰、腹部前顶、臀部后翘；右侧骨盆中立。",
+      "bytes": 387172,
+      "sha256": "caa29c8168fb23e57c0e126e1fbecc8cc7eee9247ca872f219037d4cbd6a80ca"
+    },
+    {
+      "key": "B5",
+      "file": "posture-issue-05-rib-flare.jpg",
+      "width": 1920,
+      "height": 1080,
+      "format": "JPEG",
+      "background_rgb": [
+        0,
+        0,
+        0
+      ],
+      "verified_background_pixels": 1353239,
+      "verified_background_max_channel": 0,
+      "corners_and_side_strips_max_channel": 0,
+      "visual_no_text_no_numbers_no_watermark": true,
+      "visual_anatomy_or_posture_check": "左侧下肋缘向前上方外顶；右侧肋缘内收、胸腹衔接平顺。",
+      "bytes": 707369,
+      "sha256": "3bdc0d5c84eb9191a43b159019a7d2d1819b743bc308ecbd6a1c9a569df3a59b"
+    }
+  ]
+}
