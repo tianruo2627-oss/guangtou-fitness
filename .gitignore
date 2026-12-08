@@ -1,0 +1,27 @@
+# 依赖与构建缓存
+**/node_modules/
+**/build/
+**/build_gainer/
+**/.remotion/
+**/.cache/
+*.log
+
+# 成品视频与预览输出（大文件不入 Git，建议本地留存或放 GitHub Releases）
+**/out/
+*.mp4.tmp
+
+# 外部第三方大型素材库与音效库（请运行 scripts/fetch-libraries.ps1 一键还原）
+/remotion-libraries/
+/remotion-sfx/
+
+# 暂未纳入本公开仓的其他业务目录（如需收录移除此行即可）
+/漫画带货/
+
+# 版权音乐（公开仓库不上传版权 BGM，请本地自行放置 public/bgm.mp3）
+健身科普/public/bgm.mp3
+
+# 系统与临时文件
+.DS_Store
+Thumbs.db
+desktop.ini
+*.zip
